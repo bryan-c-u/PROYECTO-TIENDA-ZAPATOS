@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shoe Store - Ventas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">Shoe Store</a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="ventas.html">Ventas</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section id="ventas" class="section-wrap">
+  <div class="section-title">
+    <h2>Tienda de Calzado</h2>
+  </div>
+
+  <!-- FILTROS -->
+  <div class="categorias">
+    <button class="active" data-category="all">Todos</button>
+    <button data-category="hombre">Hombre</button>
+    <button data-category="mujer">Mujer</button>
+    <button data-category="deportivo">Deportivo</button>
+    <button data-category="casual">Casual</button>
+  </div>
+
+  <!-- CONTENEDOR DE PRODUCTOS -->
+  <div class="catalog-grid">
+
+    <!-- PRODUCTOS -->
+    <div class="card-product" data-category="hombre">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800" alt="Zapatillas Nike Air Max">
+      <div class="card-body">
+        <h3>Nike Air Max 90</h3>
+        <p>Comodidad superior con amortiguación Air y estilo clásico urbano.</p>
+        <p class="price">$120.000</p>
+      </div>
+      <div class="card-actions">
+        <a href="#" class="btn-ghost">Agregar</a>
+      </div>
+    </div>
+
+    <div class="card-product" data-category="mujer">
+      <img src="https://images.unsplash.com/photo-1589187155478-3f7b1e42c1c3?w=800" alt="Adidas Mujer">
+      <div class="card-body">
+        <h3>Adidas Ultraboost Mujer</h3>
+        <p>Perfectas para correr o el día a día. Suavidad y soporte total.</p>
+        <p class="price">$135.000</p>
+      </div>
+      <div class="card-actions">
+        <a href="#" class="btn-ghost">Agregar</a>
+      </div>
+    </div>
+
+    <div class="card-product" data-category="deportivo">
+      <img src="https://images.unsplash.com/photo-1617637960478-9b7c6d9f40a4?w=800" alt="Puma Running">
+      <div class="card-body">
+        <h3>Puma Ignite Running</h3>
+        <p>Zapatillas ligeras diseñadas para alto rendimiento y durabilidad.</p>
+        <p class="price">$110.000</p>
+      </div>
+      <div class="card-actions">
+        <a href="#" class="btn-ghost">Agregar</a>
+      </div>
+    </div>
+
+    <div class="card-product" data-category="hombre">
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800" alt="Nike Casual">
+      <div class="card-body">
+        <h3>Nike Court Vision Low</h3>
+        <p>Inspiradas en el baloncesto retro, ofrecen estilo y confort diario.</p>
+        <p class="price">$95.000</p>
+      </div>
+      <div class="card-actions">
+        <a href="#" class="btn-ghost">Agregar</a>
+      </div>
+    </div>
+
+    <div class="card-product" data-category="casual">
+      <img src="https://images.unsplash.com/photo-1606813902916-cb6b2b41f6b0?w=800" alt="Vans Classic">
+      <div class="card-body">
+        <h3>Vans Old Skool</h3>
+        <p>El clásico eterno con su icónica franja lateral y suela waffle.</p>
+        <p class="price">$89.000</p>
+      </div>
+      <div class="card-actions">
+        <a href="#" class="btn-ghost">Agregar</a>
+      </div>
+    </div>
+
+    <div class="card-product" data-category="mujer">
+      <img src="https://images.unsplash.com/photo-1571731956672-b7c9d88ac8d5?w=800" alt="Converse Mujer">
+      <div class="card-body">
+        <h3>Converse Chuck Taylor</h3>
+        <p>Un icono de estilo que nunca pasa de moda, para combinar con todo.</p>
+        <p class="price">$85.000</p>
+      </div>
+      <div class="card-actions">
+        <a href="#" class="btn-ghost">Agregar</a>
+      </div>
+    </div>
+
+    <div class="card-product" data-category="deportivo">
+      <img src="https://images.unsplash.com/photo-1576678927484-cc907957088c?w=800" alt="Reebok Crossfit">
+      <div class="card-body">
+        <h3>Reebok Crossfit Nano</h3>
+        <p>Máxima estabilidad para entrenamientos intensos y versatilidad total.</p>
+        <p class="price">$130.000</p>
+      </div>
+      <div class="card-actions">
+        <a href="#" class="btn-ghost">Agregar</a>
+      </div>
+    </div>
+
+    <div class="card-product" data-category="casual">
+      <img src="https://images.unsplash.com/photo-1620891549027-8f54d1c7c8d2?w=800" alt="New Balance Casual">
+      <div class="card-body">
+        <h3>New Balance 574</h3>
+        <p>Diseño retro con materiales premium y comodidad incomparable.</p>
+        <p class="price">$99.000</p>
+      </div>
+      <div class="card-actions">
+        <a href="#" class="btn-ghost">Agregar</a>
+      </div>
+    </div>
+
+    <div class="card-product" data-category="hombre">
+      <img src="https://images.unsplash.com/photo-1600180758890-6d9a5c7ad8e5?w=800" alt="Under Armour">
+      <div class="card-body">
+        <h3>Under Armour Charged</h3>
+        <p>Ligereza y amortiguación ideal para entrenamientos y uso diario.</p>
+        <p class="price">$118.000</p>
+      </div>
+      <div class="card-actions">
+        <a href="#" class="btn-ghost">Agregar</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+  // Filtros de categoría con animación
+  const buttons = document.querySelectorAll(".categorias button");
+  const cards = document.querySelectorAll(".card-product");
+
+  buttons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      buttons.forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+
+      const category = btn.getAttribute("data-category");
+      cards.forEach(card => {
+        if (category === "all" || card.dataset.category === category) {
+          card.classList.add("show");
+          card.style.display = "block";
+          setTimeout(() => card.style.opacity = "1", 50);
+        } else {
+          card.classList.remove("show");
+          setTimeout(() => card.style.display = "none", 200);
+        }
+      });
+    });
+  });
+
+  // Mostrar todos al cargar
+  window.addEventListener("load", () => {
+    cards.forEach(card => card.classList.add("show"));
+  });
+</script>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="col">
+      <h4>Shoe Store</h4>
+      <p>Calzado con estilo, calidad y propósito. Envios nacionales y garantía de satisfacción.</p>
+    </div>
+
+    <div class="col">
+      <h4>Enlaces</h4>
+      <ul>
+        <li><a href="index.php">Inicio</a></li>
+        <li><a href="ventas.php">Ventas</a></li>
+        <li><a href="nosotros.php">Nosotros</a></li>
+        <li><a href="contacto.php">Contacto</a></li>
+      </ul>
+    </div>
+
+    <div class="col">
+      <h4>Contacto</h4>
+      <p>Email: <a href="mailto:info@shoestore.com">info@shoestore.com</a></p>
+      <p>Tel: +57 300 000 0000</p>
+      <p>Dirección: Calle Falsa 123, Bogotá</p>
+    </div>
+
+    <div class="col">
+      <h4>Síguenos</h4>
+      <div class="socials">
+        <a href="#" aria-label="Instagram" class="social">IG</a>
+        <a href="#" aria-label="Facebook" class="social">FB</a>
+        <a href="#" aria-label="TikTok" class="social">TT</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Shoe Store · Todos los derechos reservados</p>
+  </div>
+</footer>
+
+
+</body>
+</html>

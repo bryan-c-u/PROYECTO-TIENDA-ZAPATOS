@@ -1,0 +1,65 @@
+<!-- contacto.php -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Shoe Store - Contacto</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">Shoe Store</a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="ventas.html">Ventas</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <main>
+    <section class="section-wrap">
+      <div class="section-title">
+        <h2>Contáctanos</h2>
+        <div style="color:var(--muted)">Estamos aquí para ayudarte — escríbenos y responderemos pronto</div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-form">
+          <!-- Nota: action="#" por ahora; luego conectar a PHP que procese el envío -->
+          <form method="post" action="#" novalidate>
+            <label for="nombre" style="color:var(--muted);font-weight:600;margin-bottom:6px;display:block">Nombre</label>
+            <input id="nombre" name="nombre" type="text" placeholder="Tu nombre completo" required>
+
+            <label for="email" style="color:var(--muted);font-weight:600;margin-bottom:6px;display:block">Correo</label>
+            <input id="email" name="email" type="email" placeholder="tu@correo.com" required>
+
+            <label for="mensaje" style="color:var(--muted);font-weight:600;margin-bottom:6px;display:block">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="6" placeholder="Cuéntanos cómo podemos ayudarte" required></textarea>
+
+            <button type="submit">Enviar mensaje</button>
+          </form>
+        </div>
+
+        <aside class="contact-info">
+          <h3 style="color:var(--accent)">Información</h3>
+          <p style="color:var(--muted)">Horario de atención: Lun - Vie 9:00 - 18:00</p>
+          <p>Email: <a href="mailto:info@shoestore.com">info@shoestore.com</a></p>
+          <p>Tel: +57 300 000 0000</p>
+
+          <h4 style="margin-top:1rem">Visítanos</h4>
+          <p style="color:var(--muted)">Tienda física & showroom previa cita. Dirección: Calle Falsa 123, Bogotá.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <?php include 'footer.php'; ?>
+</body>
+</html>
